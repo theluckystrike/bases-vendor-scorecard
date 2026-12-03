@@ -1,0 +1,11 @@
+{
+	"id": "bases-vendor-scorecard",
+	"name": "Bases Vendor Scorecard",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Score SaaS vendors and procurement options with weighted criteria in Bases views.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
